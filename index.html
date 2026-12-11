@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#c6c6c6"><title>The Grammar of Use — An index of actions</title>
+<link rel="stylesheet" href="styles.css">
+<script src="vendor/d3.v5.min.js" defer></script><script src="data.js" defer></script><script src="project-relevance.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="identity"><span class="edition">AN INDEX OF ACTIONS</span><h1>THE GRAMMAR <i>OF</i> USE</h1></div>
+  <div class="premise"></div>
+  <nav aria-label="Site sections"><button id="atlas-btn" class="nav-btn active">Atlas</button><button id="method-btn" class="nav-btn">Method</button><button id="sources-btn" class="nav-btn">Sources</button></nav>
+</header>
+<main id="atlas">
+<aside class="index" aria-label="Artifact index">
+  <div class="index-head"><div class="mono">01 / Object index</div><div id="result-count" class="mono">50 / 50</div></div>
+  <label class="search-label"><span class="sr-only">Search objects</span><input type="search" id="search" placeholder="Search artifacts…" autocomplete="off"></label>
+  <div class="index-content"><ol id="object-list"></ol></div>
+  <div class="index-foot"><span class="mono">A–Z / SELECT AN OBJECT</span><button id="clear-filter" hidden>Clear</button></div>
+</aside>
+<section class="network" aria-label="Interactive artifact network">
+  <div class="graph-top"><div class="eyebrow"><span class="red-dot"></span> FIG. 01 / RELATIONAL FIELD</div><div class="graph-status" id="graph-status" aria-live="polite">50 artifacts · shared actions</div></div>
+  <svg id="network-svg" role="group" aria-label="Network of artifacts linked by shared actions" viewBox="0 0 1200 820"></svg>
+  <div class="legend"><span><i class="line-key"></i> Shared action</span><span><i class="shape-key"></i> Artifact</span><span>Scroll to zoom · drag to pan</span></div>
+  <div class="map-tools"><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">−</button><button id="reset-view" aria-label="Reset view">⌂</button></div>
+  <div id="hover-card" hidden></div>
+  <div id="empty-state" hidden>No artifacts match your search.</div>
+</section>
+<aside class="record" id="record" aria-live="polite" hidden>
+  <div class="record-head"><span class="mono" id="record-no">OBJECT RECORD</span><button id="close-record" aria-label="Close artifact record">×</button></div>
+  <div id="record-body"></div>
+</aside>
+</main>
+<section id="action-dock" aria-label="Action filters">
+  <div class="dock-label"><span class="mono">02 / ACTION INDEX</span><span>Choose a verb to deconstruct its grammar.</span></div>
+  <div id="action-list" class="action-list"></div>
+</section>
+<footer><span>RUBY LEE — USELESS MACHINES / 2026</span><span id="footer-stat"></span><span>DESIGN AS A SCRIPT</span></footer>
+<dialog id="info-dialog"><div class="dialog-head"><span class="mono" id="info-kicker">RESEARCH</span><button id="close-dialog" aria-label="Close">×</button></div><div id="info-content"></div></dialog>
+<noscript>This atlas requires JavaScript to display the network and research records.</noscript>
+</body>
+</html>
