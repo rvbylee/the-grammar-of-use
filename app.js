@@ -131,7 +131,7 @@
   }
   const method = `
 <h2>Objects are scripts.</h2><p><i>An experimental index of the actions that designed objects ask of us.</i></p>
-<p>We typically ask what a machine does for us. This project reverses the question: what does a machine require of the body, the person or the surrounding environment in order to become useful? The atlas assembles fifty artifacts and treats their expected patterns of action as a visual vocabulary.</p>
+<p> We tend to think about machines in terms of what they do for us, giving considerably less thought to what they ask of us in return. This project takes the latter as its point of departure: what conditions must the body, the user, or the surrounding environment satisfy before a machine can be of any use at all? The atlas assembles fifty artifacts and treats their expected patterns of action as a visual vocabulary.</p>
 <div class="method-grid">
  <div class="method-cell"><span class="mono">01 — Sara Ahmed</span><h3>Identify intended use</h3><blockquote>“Use is distributed between persons and things.”</blockquote><p><small><i>What's the Use?</i>, p. 7.</small></p><p>Record the intended function and the conditions that make use possible.</p></div>
  <div class="method-cell"><span class="mono">02 — Langdon Winner</span><h3>Locate the constraint</h3><blockquote>“technical arrangements that precede the use of the things in question”</blockquote><p><small>“Do Artifacts Have Politics?”, p. 125.</small></p><p>Examine how material or technical arrangements privilege some ways of acting over others.</p></div>
@@ -141,7 +141,7 @@
 <h3>Descriptive data</h3><p>${data.length} artifact types · ${verbs.length} distinct action words · ${totalActions} coded action assignments · ${allEdges.length} object pairings with at least one common verb. These are counts of this project's interpretive coding, not frequencies of real-world behavior. The network layout is a visual arrangement, not a statistical model.</p>
 <p>The codebook intentionally selects only some observable actions. Terms apply to the relevant participant or system (e.g. RECORD for a camera). The same action does not imply the same outcome or political significance. No users were tested; the use cases and consequences are speculative examples.</p>
 <h3>Useful / useless</h3><p>A machine is useful when it enables a desired action, and becomes useless to a person when its design makes that action inaccessible.</p>
-<h3>Why a machine?</h3><p>This website is itself a classificatory machine: it takes the research records as input, encodes them as action labels, and generates relationships as output. Its usefulness is critical rather than productive: it reveals assumptions built into objects but doesn't optimize or automate the everyday activities it depicts.</p>`;
+<h3>Why a machine?</h3><p>The atlas is itself a classificatory machine (somewhat ironically): through the codification of research records into action labels, it delineates affinities between disparate artifacts. Its utility is epistemic rather than productive, making visible the tacit prescriptions embedded in everyday objects without seeking to optimize or automate their use.</p>`;
   const bibliography = `
   <h2>Sources & attribution</h2>
 
