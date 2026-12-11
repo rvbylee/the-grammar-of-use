@@ -1,6 +1,3 @@
-/* The Grammar of Use — artifact-specific research interpretations
-   Load after data.js and before app.js. These are qualitative interpretations
-   of the project dataset, not claims of experimental verification. */
 (() => {
   "use strict";
   const relevance = {
