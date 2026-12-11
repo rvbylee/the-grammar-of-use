@@ -1,4 +1,3 @@
-"""Compile the human-readable TSV + source manifest into offline JS and JSON."""
 from pathlib import Path
 import json,re
 R=Path(__file__).resolve().parents[1]

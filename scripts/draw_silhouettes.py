@@ -1,6 +1,3 @@
-"""Build original vector silhouettes for the atlas, including fallbacks for unavailable photographs.
-These drawings are schematic interpretations, not traced source photographs.
-"""
 from pathlib import Path
 import re
 R=Path(__file__).resolve().parents[1]

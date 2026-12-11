@@ -1,4 +1,3 @@
-/* The Grammar of Use — static, local-first artifact atlas. D3 is bundled. */
 (() => {
   "use strict";
   const data = window.GRAMMAR_ARTIFACTS, $ = id => document.getElementById(id);
@@ -17,8 +16,6 @@
   const edgeByKey = new Map(allEdges.map(e => [e.key, e]));
   const keys = new Set();
   const add = (a, b) => { const k = [a.id, b.id].sort().join('|'); if (edgeByKey.has(k)) keys.add(k) };
-  // A sparse, deterministic backbone: each verb forms a chain and multi-verb pairs are preserved.
-  // All shared-action links appear on selection/filter, including those not drawn in the default view.
   verbs.forEach(v => {
     const items = data.filter(d => d.actions.includes(v)).sort((a, b) => a.category.localeCompare(b.category) || a.name.localeCompare(b.name));
     for (let i = 1; i < items.length; i++)add(items[i - 1], items[i]);
@@ -40,10 +37,9 @@
   const xmin = d3.min(data, d => d.x - d.size / 2), xmax = d3.max(data, d => d.x + d.size / 2);
   const ymin = d3.min(data, d => d.y - d.size / 2), ymax = d3.max(data, d => d.y + d.size / 2);
   const dx = xmax - xmin, dy = ymax - ymin;
-  // Normalize the node positions into a wide field, preserving spacing; silhouettes do not scale non-uniformly.
+
   data.forEach(d => { d.x = 75 + (d.x - xmin) * (W - 150) / dx; d.y = 80 + (d.y - ymin) * (H - 160) / dy; d.anchorX = d.x; d.anchorY = d.y; d.vx = 0; d.vy = 0 });
-  // A second collision pass in rendered coordinate space prevents compression
-  // of the initial force layout from making silhouettes overlap.
+
   const polish = d3.forceSimulation(data).stop().force("collision", d3.forceCollide(d => d.size / 2 + 10).strength(1).iterations(5))
     .force("x", d3.forceX(d => d.anchorX).strength(.06)).force("y", d3.forceY(d => d.anchorY).strength(.06));
   for (let i = 0; i < 220; i++) { polish.tick(); data.forEach(d => { d.x = Math.max(61, Math.min(W - 61, d.x)); d.y = Math.max(64, Math.min(H - 64, d.y)); }); }

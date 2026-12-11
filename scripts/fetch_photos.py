@@ -1,9 +1,3 @@
-"""Re-download missing approved reference photographs through the Commons API.
-
-The bundled, verified photo-credits.json is the authoritative manifest. This
-script never replaces that manifest with unreviewed search results.
-Network is required only if you choose to run it; the website runs offline.
-"""
 import urllib.request, urllib.parse, json, io, time
 from pathlib import Path
 from PIL import Image

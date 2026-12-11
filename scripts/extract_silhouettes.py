@@ -1,9 +1,3 @@
-"""Generate red silhouettes from licensed reference photographs using local Rembg.
-Install with: python -m pip install 'rembg[cpu]' pillow
-The model may download on its first run. No API key is needed.
-The selection file records which results passed visual review. All other nodes
-use original schematic drawings, so no misleading cutout is shown.
-"""
 from pathlib import Path
 import sys, json
 from PIL import Image
